@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Untuk Ioo 🤍🩵</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="love-container"></div>
+
+<div id="loveRain"></div>
+<div id="balloonContainer"></div>
+<div id="sparkleContainer"></div>
+
+<!-- Slide 1 -->
+
+<section class="slide active" id="slide1">
+
+    <div class="card">
+        <h2>☁️🌞☁️</h2>
+        <h1> 🩵 Hai Ioo 🤍</h1>
+
+        <p>
+
+            Aku punya sesuatu yang ingin
+            kamu lihat...
+
+        </p>
+
+        <small>Dilarang skip yaa 😤</small>
+
+        <button onclick="nextSlide(2)">
+
+             Klik Ini Ya 
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- Slide 2 -->
+
+<section class="slide" id="slide2">
+
+<div class="card">
+
+<h2>🩵 Tebak Dulu Ya 🩵</h2>
+
+<p>
+
+Apa Warna Favorit Kita?
+
+</p>
+
+<div class="quiz">
+
+<button onclick="cekJawaban(true)">
+💙 Biru & 🤍 Putih
+</button>
+
+<button onclick="cekJawaban(false)">
+❤️ Merah & 🖤 Hitam
+</button>
+
+<button onclick="cekJawaban(false)">
+💚 Hijau 
+</button>
+
+</div>
+
+<p id="hasil"></p>
+
+</div>
+
+</section>
+
+<!-- ==================== -->
+<!-- Slide 3 -->
+<!-- ==================== -->
+
+<section class="slide" id="slide3">
+
+<div class="card">
+
+<h2>🧩 Puzzle Time 🤍</h2>
+
+<p>
+
+Buka semua kotaknya yaa 🥹
+
+</p>
+
+<div class="puzzle">
+
+<img src="assets/foto1.jpg" class="foto">
+
+<div class="kotak" onclick="buka(this)"></div>
+<div class="kotak" onclick="buka(this)"></div>
+<div class="kotak" onclick="buka(this)"></div>
+<div class="kotak" onclick="buka(this)"></div>
+
+</div>
+
+<p id="pesanPuzzle"></p>
+
+<button id="btnPuzzle"
+onclick="nextSlide(4)"
+style="display:none">
+
+🤍 Lanjut
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Slide 4 -->
+
+<section class="slide" id="slide4">
+
+<div class="card">
+
+<h1>🤍</h1>
+
+<h2>Siap-siap ya...</h2>
+
+<p>
+
+Aku cuma minta satu hal.
+
+Baca semuanya sampai selesai ya.
+
+🥹💙
+
+</p>
+
+<button onclick="nextSlide(5)">
+
+Aku Siap
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Slide 5 -->
+
+<section class="slide" id="slide5">
+
+<div class="card">
+
+<h2>💌 Hai Ioo...</h2>
+
+<p>
+Aku masih di sini, aku nggak pergi. Mungkin sekarang kamu cuma butuh ruang untuk dirimu sendiri. Tapi aku yakin kalau suatu saat nanti kita bisa seperti dulu lagi, dengan versi terbaik dari diri kita masing-masing.
+
+Aku selalu sayang dan cinta sama kamu. Rasa itu nggak pernah hilang. Semakin aku berusaha menghilangkannya, malah semakin sakit. Wkwk, sekarang aku udah nggak gengsi lagi buat bilang kalau aku sayang banget sama kamu. <br></br>
+
+"I still believe you're the right person, we're just in the wrong time."
+</p>
+
+<button onclick="nextSlide(6)">
+
+Lanjut →
+
+</button>
+
+</div>
+
+</section>
+
+<section class="slide" id="slide6">
+
+<div class="card">
+
+<h2>💙</h2>
+
+<p>
+
+Gimana kabarmu? <br>
+
+Sehat nggak? <br>
+
+Setelah nggak sama aku, kamu jadi lebih bahagia atau malah sebaliknya? Apa pun itu, aku cuma berharap kamu selalu bahagia ya, Ioo.
+
+Kalau waktu bisa diputar, aku bakal ngehalangin kamu buat nggak pergi dari hidupku. Soalnya waktu sama kamu, aku ngerasa hidup lagi.
+
+
+</p>
+
+<button onclick="nextSlide(7)">
+
+Lanjut →
+
+</button>
+
+</div>
+
+</section>
+
+
+<section class="slide" id="slide7">
+
+<div class="card card-scroll">
+
+<h2>🤍</h2>
+
+<p>
+
+Bahkan sampai sekarang orang tuaku belum tahu kalau kita udah nggak sama-sama lagi.<br>
+
+Aku selalu doain kamu supaya selalu baik-baik aja, bahkan di sepertiga malamku.<br>
+
+Padahal aku sebahagia itu waktu sama kamu. Semua masalah sebenarnya pasti ada solusinya, tapi kenapa waktu itu kamu nggak mau dengerin semua yang pengen aku omongin?
+
+Tetap jadi Ioo yang aku kenal ya. Jangan jahat sama diri kamu sendiri.<br></br>
+
+Aku sangat bangga pada dirimu karena aku tahu bagaimana rasanya menjadi dirimu setiap hari.
+
+
+
+</p>
+
+<button onclick="nextSlide(8)">
+
+Lanjut →
+
+</button>
+
+</div>
+
+</section>
+
+
+<section class="slide" id="slide8">
+
+<div class="card">
+
+<h2>💙</h2>
+
+<p>
+
+di balik sosok gadis yang ingin menghabiskan setiap detik bersamamu
+tersembunyi seorang gadis yang selalu duduk sendirian
+menangis sendirian
+melampiaskan emosi pada diri sendiri
+membenahi diri sendiri, dan melewati semuanya sendirian
+
+</p>
+
+<button onclick="nextSlide(9)">
+
+Lanjut →
+
+</button>
+
+</div>
+
+</section>
+
+<section class="slide" id="slide9">
+
+<div class="card">
+
+<h2>💙</h2>
+
+<p>
+
+
+Aku takut kalau nanti kamu deket sama cewek lain, tapi dia nggak bisa ngerti kamu, nggak bisa jadi pendengar yang baik waktu kamu lagi cerita. <br>
+
+Kamu masih inget nggak perjuanganmu dulu buat ngeluluhin aku? Padahal dulu aku udah bilang nggak suka sama kamu. Tapi semua perjuanganmu yang bikin aku akhirnya luluh dan yakin kalau kamu adalah orang terakhir yang aku pilih.
+
+</p>
+
+<button onclick="nextSlide(10)">
+
+Lanjut →
+
+</button>
+
+</div>
+
+</section>
+
+<section class="slide" id="slide10">
+
+<div class="card">
+
+<h2>🤍💙</h2>
+
+<p>
+
+Barang-barang dari kamu masih aku simpan.<br>
+
+Parfum yang dulu selalu aku cium saat kangen sekarang bahkan udah nggak berani aku sentuh.
+
+Cincin favorit pemberianmu juga masih ada.
+
+Bunga pemberianmu juga masih aku simpan.
+
+Aku nggak pernah buang semuanya, karena aku tahu itu semua hasil kerja kerasmu.
+
+<br> Aku masih ingat pertama kali kita bertemu, bagaimana kita perlahan menjadi lebih dekat setelah itu, percakapan yang berlangsung berjam-jam, tempat-tempat yang terasa istimewa karena kehadiranmu, dan sekarang semua itu hanya tinggal dalam ingatanku.
+</p>
+
+<button onclick="nextSlide(11)">
+
+Lanjut →
+
+</button>
+
+</div>
+
+</section>
+
+<section class="slide" id="slide11">
+
+<div class="card">
+
+<h2>🤍💙</h2>
+
+<p>
+
+Sekarang banyak yang deketin aku.
+
+Tapi gimana ya...
+
+Aku udah nggak punya energi buat mulai lagi.
+
+Yang aku mau tetap kamu.
+
+Yang paling sakit waktu ada yang nanya,<br>
+
+"Kenapa putus? Padahal kalian berdua mirip."<br>
+
+Di situ aku cuma bisa bales pakai senyum.
+
+</p>
+
+<button onclick="nextSlide(12)">
+
+Lanjut →
+
+</button>
+
+</div>
+
+</section>
+
+<section class="slide" id="slide12">
+
+<div class="card">
+
+<h2>🤍💙</h2>
+
+<p>
+
+If you need me, I'm here.<br>
+
+If you don't need me, I'm still here.<br>
+
+I miss you.<br>
+
+Sama kayak waktu kita pakai HP couple dulu.
+
+Bedanya...
+
+Punya kamu masih bertuliskan "I Love You."<br></br>
+
+Aku udah coba berbagai cara buat lupain kamu, tapi semuanya selalu muter lagi di kepala.
+
+</p>
+
+<button onclick="nextSlide(13)">
+
+Lanjut →
+
+</button>
+
+</div>
+
+</section>
+
+<section class="slide" id="slide13">
+
+<div class="card card-scroll">
+
+<h2>🤍💙</h2>
+
+<p>
+
+Aku masih inget wajahmu.<br>
+
+Suaramu.<br>
+
+Candaanmu.<br>
+
+Nada bicaramu.<br>
+
+Harum parfummu.<br>
+
+Dan semua sifatmu.<br>
+
+Yang kamu lihat mungkin aku orangnya gengsi. Padahal sebenarnya aku sesayang itu sama kamu.
+
+Hampir setiap hari aku selalu nge-post tentang kamu, tapi kamunya aku private wkwk. <br>
+
+Dan setelah kita nggak bareng lagi, banyak yang nanya,
+
+"Tumben nggak post?"
+
+Padahal kita udah nggak sama-sama lagi. <br></br>
+
+Terkadang, bentuk cinta yang paling tulus justru ada pada keputusan untuk sama-sama menjaga jarak, karena sadar ada tanggung jawab dan ketidaksiapan yang harus diselesaikan terlebih dahulu.
+</p>
+
+<button onclick="nextSlide(14)">
+
+Lanjut →
+
+</button>
+
+</div>
+
+</section>
+
+<section class="slide" id="slide14">
+
+<div class="card card-scroll">
+
+<h2>🤍💙</h2>
+
+<p>
+I pray that God will give you all the great and genuine things that you deserve.<br>
+
+Terima kasih atas semua yang udah kamu kasih ke aku.<br>
+
+Terima kasih karena dulu kamu bikin aku bisa makan dengan enak, bisa tidur dengan tenang.<br>
+
+Terima kasih untuk semua usahamu, bahkan rela begadang tengah malam cuma buat komunikasi sama aku.<br>
+
+I'm always here if you need me.<br></br>
+
+Sebab pada akhirnya, kalau memang takdirnya bersama, sejauh apa pun jaraknya dan seberapa lama prosesnya, semesta pasti punya cara untuk menyatukan kembali di waktu yang tepat.
+</p>
+
+<button onclick="nextSlide(15)">
+
+Lanjut →
+
+</button>
+
+</div>
+
+</section>
+
+<section class="slide" id="slide15">
+
+<div class="card">
+
+<h2>🤍💙</h2>
+
+<p>
+Cinta itu ibarat angka 421.<br>
+
+4 mata.<br>
+
+2 hati.<br>
+
+1 tujuan.<br>
+
+Kenapa nggak ada angka 3?<br>
+
+Karena sebuah hubungan akan hancur jika ada orang ketiga di dalamnya.
+</p>
+
+<button onclick="playMusic(); startLove(); startBalloon(); startSparkle(); nextSlide(16)">
+
+Lanjut →
+
+</button>
+
+</div>
+
+</section>
+
+<section class="slide" id="slide16">
+
+    <div class="card">
+
+        <h2>📸 Kenangan Kita 🤍</h2>
+
+        <div class="album">
+
+            <img id="albumImage" src="assets/foto1.jpg">
+
+            <video id="albumVideo" controls style="display:none;">
+                <source id="videoSource" src="">
+            </video>
+
+        </div>
+
+        <div class="navigator">
+
+            <button onclick="prevMedia()">⬅</button>
+
+            <span id="counter">1 / 9</span>
+
+            <button onclick="nextMedia()">➡</button>
+
+        </div>
+        
+        <div>
+           <button onclick="nextSlide(17)">
+    Lanjut 🤍
+</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="slide" id="slide17">
+
+<div class="card">
+
+<h1>🤍💙</h1>
+
+<h2>Thank You</h2>
+
+<p>
+
+Thank you for being<br>
+
+part of my life.<br>
+
+🤍<br>
+
+I still miss you.<br></br>
+
+AKU CUMA MINTA SATU HAL. TOLONG LUANGIN SEDIKIT WAKTUMU BUAT KETEMU AKU. CUKUP SEKALI AJA.
+SETELAH ITU, KALAU MEMANG KEPUTUSANMU TETAP SAMA, AKU AKAN MENGHARGAINYA.
+
+</p>
+
+<button onclick="endingAnimation()">
+
+🤍💙
+
+</button>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+<div id="ending">
+
+    <h1>🤍💙</h1>
+
+    <h2>Thank You 🤍</h2>
+
+    <p>
+        Thank you for opening this little memory.
+    </p>
+
+</div>
+<audio id="bgm" preload="auto">
+    <source src="assets/musik.mp3" type="audio/mpeg">
+</audio>
+</body>
+
+</html>
